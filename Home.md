@@ -1,5 +1,5 @@
 Welcome to the NOP wiki!
-````C#
+````csharp
     /// <summary>
     /// An immutable linked list.
     /// </summary>
@@ -9,3 +9,4 @@ Welcome to the NOP wiki!
         private static readonly NOPList<T> _empty = new NOPList<T> (default(T), null);
         private T _first;
         private NOPList<T> _rest;
+````
